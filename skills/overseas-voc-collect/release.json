@@ -1,0 +1,13 @@
+{
+  "skill": "overseas-voc-collect",
+  "version": "1.1.0",
+  "external_access": {
+    "providers": ["nvidia_public_discourse", "arctic_shift", "github_api", "youtube_data_api_v3"],
+    "transport": "https"
+  },
+  "contracts": {
+    "collection": "overseas-voc-v1",
+    "analysis_handoff": "existing_local_items_contract",
+    "downstream_collection_mode": "offline"
+  }
+}

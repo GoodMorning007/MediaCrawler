@@ -34,3 +34,8 @@ node_modules/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# 海外四平台采集：本机环境、配置与采集结果
+.venv-overseas/
+runs/
+collection-config.json

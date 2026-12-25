@@ -1,0 +1,50 @@
+{
+  "research_object": "填写产品名称",
+  "research_question": "填写本轮希望了解的产品体验问题",
+  "date_from": "2026-08-01T00:00:00Z",
+  "date_to": "2026-09-01T00:00:00Z",
+  "sources": [
+    "nvidia_forum",
+    "reddit",
+    "github",
+    "youtube"
+  ],
+  "request_delay_seconds": 1.0,
+  "request_timeout_seconds": 45,
+  "nvidia_forum": {
+    "category_url": "https://forums.developer.nvidia.com/c/accelerated-computing/dgx-spark-gb10/dgx-spark-gb10/721.json",
+    "max_pages": 5,
+    "max_topics": 20,
+    "include_comments": true
+  },
+  "reddit": {
+    "subreddits": [
+      "LocalLLaMA"
+    ],
+    "queries": [
+      "替换为产品名称"
+    ],
+    "max_posts_per_query": 20,
+    "max_total_posts": 10,
+    "timeout_retry_slices": 2,
+    "include_comments": true,
+    "max_comments_per_thread": 100
+  },
+  "github": {
+    "queries": [
+      "\"替换为产品名称\" in:title,body is:issue"
+    ],
+    "max_issues": 10,
+    "include_comments": true
+  },
+  "youtube": {
+    "queries": [
+      "替换为产品名称 review"
+    ],
+    "max_videos_per_query": 10,
+    "max_search_pages": 2,
+    "max_comment_pages": 2,
+    "max_reply_pages": 2,
+    "include_replies": true
+  }
+}
