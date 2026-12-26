@@ -8,7 +8,7 @@
 | [批量采集帖子和评论](guaikei-collect/SKILL.md) | 选小红书或抖音，确认关键词、时间范围和数量上限。按需采集评论、回复和作者信息。 | 采集结果 Excel | [使用手册](https://zt18211674869-droid.github.io/MediaCrawler/skills/guides/guaikei-collect.html) · [演示](https://zt18211674869-droid.github.io/MediaCrawler/demo.html#2) |
 | [建立三级标签字典](voc-taxonomy-builder/SKILL.md) | 用样本或研究要求定义标签。写清每个标签的适用条件，以及容易混淆的情况。 | 标签字典 Excel | [使用手册](https://zt18211674869-droid.github.io/MediaCrawler/skills/guides/voc-taxonomy-builder.html) · [演示](https://zt18211674869-droid.github.io/MediaCrawler/demo.html#3) |
 | [逐条打标并核对原文](voc-excel-tagger/SKILL.md) | 同时选择字典和原始数据表，指定分析列。逐条判断，校验标签编码和原文证据，回填到结果表。 | 带标签和证据的 Excel | [使用手册](https://zt18211674869-droid.github.io/MediaCrawler/skills/guides/voc-excel-tagger.html) · [演示](https://zt18211674869-droid.github.io/MediaCrawler/demo.html#4) |
-| [形成研究报告](social-voc-analysis/SKILL.md) | 说明要回答的业务问题，提供原始材料和已有标签。报告列出样本范围、统计分母、典型原声与局限。 | 可追溯的 HTML 报告 | [使用手册](https://zt18211674869-droid.github.io/MediaCrawler/skills/guides/social-voc-analysis.html) · [演示](https://zt18211674869-droid.github.io/MediaCrawler/demo.html#5) |
+| [形成研究报告](social-voc-analysis/SKILL.md) | 说明要回答的业务问题，提供原始材料和已有标签。报告列出样本范围、统计分母、典型原声与局限。可选用户旅程与阶段净评价，卡片确认后生成曲线和可回查明细。 | 可追溯的 HTML 报告 | [使用手册](https://zt18211674869-droid.github.io/MediaCrawler/skills/guides/social-voc-analysis.html) · [演示](https://zt18211674869-droid.github.io/MediaCrawler/demo.html#5) |
 | [海外四平台公开反馈采集](overseas-voc-collect/SKILL.md) | 用配置弹窗设置 Reddit、GitHub、YouTube 与 NVIDIA Forum 的范围和数量 | 采集结果 Excel 和可回查本地包 | [使用手册](guides/overseas-voc-collect.html) |
 
 ## 安装
@@ -24,3 +24,4 @@
 ## 如何交接
 
 采集后保留原表和来源。建字典后记录版本，将原表和字典一起交给打标技能。生成报告时附上研究问题、原表、可用的标签结果及统计口径，抽查原文和分母。各步可按需独立执行。
+

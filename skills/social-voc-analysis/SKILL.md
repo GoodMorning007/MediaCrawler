@@ -55,6 +55,14 @@ description: 独立分析小红书、抖音等社交材料，开展舆情、竞�
 4. **解释材料并形成回答。** 读取 [references/decision-synthesis.md](references/decision-synthesis.md)。舆情研究先区分事件、来源说法与争议，再解释不同评价；竞品研究同维度比较定位、优势、不足及成立条件，按需结合场景、旅程与用户预期。区分来源明说与分析推断，用户需要产品设计时才展开方案。证据关系按具体主张判定，统计从冻结判定计算；不同立场不自动构成反证，共同主题不能代替产品差异，未知不能写成缺功能。
 5. **编写并审阅正式报告。** 读取 [references/output.md](references/output.md) 和 [references/report-language.md](references/report-language.md)；HTML 另读 [references/report-design.md](references/report-design.md)。将分析台账转写为明确判断，以专业书面语回答主问题；按阅读任务选择段落、比较表、行为路径或图表，证据就近可查。根据内容选择连续章节、目录、Tab 或独立视图，各视图共用证据口径；不默认堆满模块或交互。语言修订与实质分析修订分别留痕，不暗改编码、分母、引文和来源日期。
 
+## 可选：用户旅程与阶段净评价
+
+用户需要按任务阶段比较评价、定位障碍或绘制旅程图时，读取 [阶段净评价模块](references/journey-evaluation.md)。先运行 `scripts/start_journey.py`，沿用仓库“选择资料→确认与分析”的本机配置卡片，等待用户提交；仅本模块增加此入口。可读取已有 Excel/CSV 标签，或规范的 opinions.json；缺标签时由当前 AI 逐条语义判断，脚本不按关键词代判。
+
+用 `scripts/journey_evaluation.py` 冻结明细、按确认的单位与权重统计，生成本地 HTML、可回查 Excel、CSV 和 SVG，已有本机浏览器时可选 PNG。净评价是阶段内正负评价的差额比例，不是同一用户的连续情绪；未知单列、空阶段断开。每阶段显示去重有效记录数和声量，小样本注明仅供参考。阶段行为、触点、痛点及优势由真实记录支持，缺证据保留空白。
+
+输出使用原 `report-bindings-v1` 和新增 `journey-evaluation-v1`，不覆盖原 `journey-map-v1`。独立历史表格统计不自动补签原文复核、覆盖或正式研究完成。正式研究接入方式与统一校验见模块文档。
+
 ## 可信边界
 
 - 帖子/视频数、已取评论数、证据片段数、观点数与可辨认账号数分别统计。对每个比例说明分子、分母、单位、窗口及多选规则；只描述本次样本，不推算平台用户占比。
@@ -76,8 +84,10 @@ description: 独立分析小红书、抖音等社交材料，开展舆情、竞�
 | MCP 输出映射与任务恢复 | [本地 MCP 工具](references/mcp-local-tools.md) |
 | 来源、观点与完整复核 | validate_analysis.py、validate_opinions.py、validate_coverage.py；见 [覆盖规范](references/coverage.md) |
 | 样本分布 | validate_quantitative.py；见 [定量规范](references/quantitative-analysis.md) |
+| 阶段净评价 | journey_evaluation.py validate；配置卡片、口径与文件见 [模块规范](references/journey-evaluation.md) |
 | 关键词或旅程 | validate_research_modules.py 显式指定 keywords/journey/all；auto 跳过不代表必需模块通过 |
 | 报告数字、发现、原声与修订依赖 | [报告绑定](references/report-bindings.md)、validate_report_bindings.py、artifact_manifest.py |
 | 正式成稿与实际界面 | [输出](references/output.md)、[语言](references/report-language.md)、[视觉](references/report-design.md)；语言扫描仅提示候选问题 |
 
 原文回链、覆盖、统计单位和分母必须核对；确定性全量完成声明继续使用 coverage 的 --require-complete。结构校验不证明语义正确，复核记录不证明真人参与，未实际渲染不能声称视觉验收通过。真实歧义、未处理及未执行的检查分别披露。局部检查和统一入口均保留原件与历史快照，不自动补签完成。
+

@@ -140,6 +140,24 @@ def validate(run_dir, profile="analysis"):
         if enabled or (run / filename).exists():
             requested.append(module)
             invoke(module, lambda m=module: validate_research_modules.validate(run, m))
+    evaluation_enabled = bool(selected & {"journey_evaluation", "阶段净评价"})
+    if evaluation_enabled or (run / "journey-evaluation.json").exists():
+        requested.append("journey_evaluation")
+        def check_evaluation():
+            directory = plan.get("journey_evaluation_plan", {}).get("run_dir", ".")
+            if not isinstance(directory, str) or Path(directory).is_absolute():
+                raise ValueError("journey evaluation directory must be relative")
+            target = (run / directory).resolve()
+            if not target.is_relative_to(run):
+                raise ValueError("journey evaluation directory leaves run")
+            module = importlib.import_module("journey_evaluation")
+            result = module.validate(target)
+            if (target / "input/source.json").exists() and (run / "opinions.json").exists():
+                if module.sha(target / "input/source.json") != module.sha(run / "opinions.json"):
+                    result["errors"].append("journey evaluation uses an older opinion snapshot")
+                    result["ok"] = False
+            return result
+        invoke("journey_evaluation", check_evaluation)
     dimensions["modules"]["status"] = ("failed" if any(checks[m].get("errors") for m in requested) else "passed") if requested else "not_applicable"
     quant = plan.get("quantitative_plan", {})
     if quant.get("mode") == "sample_distribution" or quant.get("required_tables") or (run / "quantitative-spec.json").exists():
@@ -308,3 +326,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

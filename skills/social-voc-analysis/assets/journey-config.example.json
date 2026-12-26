@@ -1,0 +1,17 @@
+{
+  "schema_version": "journey-evaluation-config-v1",
+  "scope": "模拟示例：首次完成任务的反馈；请替换为本次研究范围",
+  "source": {"path": "feedback.xlsx", "sheet": "明细", "header_row": 1},
+  "fields": {
+    "id": "记录ID", "text": "原文", "stage": "主阶段", "secondary_stage": "次阶段",
+    "polarity": "评价", "weight": "", "review": "待复核", "rationale": "判断理由",
+    "source_key": "来源键", "url": "原始链接"
+  },
+  "stages": [
+    {"id": "prepare", "label": "准备", "definition": "开始实际任务前的环境与材料准备", "boundary": "实际操作与结果确认不归入本阶段"},
+    {"id": "execute", "label": "执行", "definition": "实际完成任务的操作过程", "boundary": "准备工作与完成后的结果确认不归入本阶段"},
+    {"id": "confirm", "label": "确认结果", "definition": "任务完成后的结果查看与确认", "boundary": "操作中的调试仍归入执行"}
+  ],
+  "assignment_mode": "primary", "weight_mode": "records", "include_review": false,
+  "small_sample_threshold": 5, "text_kind": "provided_text"
+}

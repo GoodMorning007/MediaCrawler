@@ -37,3 +37,8 @@
 - [GOV.UK Measuring completion rate](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate)：采用明确任务起止和完成分母的原则；不把政务交易指标原样套作 App 舆情结果。
 
 资料核对日期：2026-11-09。
+
+
+## 可选的阶段评价分布
+
+跨来源材料可以比较各阶段的正负向评价，使用 [阶段净评价模块](journey-evaluation.md) 的独立契约和脚本，图名为“阶段净评价”，不是本规范的平均情绪曲线。原有 emotions 仍只接收明确情绪自述，observed_proxy 仍只表示来源覆盖；不得把净评价塞入两者。
