@@ -1,0 +1,198 @@
+{
+  "schema_version": "voc-resource-index-v1",
+  "version": "reference-v1.0",
+  "resources": [
+    {
+      "id": "kei.general",
+      "domain": "通用",
+      "axis": "overall_satisfaction_kei",
+      "title": "通用·满意度KEI",
+      "scope": "通用整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "通用/满意度KEI.json",
+      "xlsx": "通用/满意度KEI.xlsx",
+      "markdown": "通用/满意度KEI.md",
+      "source_item_count": 12,
+      "leaf_count": 18,
+      "sha256": {
+        "json": "6e5fea8a494af77cbbfd810316ac70f1a77ef738fa5664cab7f3f1f3749b8647",
+        "xlsx": "472b6e9f62fbf77b5c0fc6ec547696eda930efca7506bfe841742f758ec8db3a"
+      }
+    },
+    {
+      "id": "kei.terminal",
+      "domain": "终端",
+      "axis": "overall_satisfaction_kei",
+      "title": "终端·满意度KEI",
+      "scope": "终端整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "终端/满意度KEI.json",
+      "xlsx": "终端/满意度KEI.xlsx",
+      "markdown": "终端/满意度KEI.md",
+      "source_item_count": 16,
+      "leaf_count": 28,
+      "sha256": {
+        "json": "32d18a07d92821cd52ff01df87c528bde99542f7065f6b54524fc5061e8bb449",
+        "xlsx": "9b29c0014ed3dbb29938c2aee9c038e94670cd07020889af5df7e17408d5a91a"
+      }
+    },
+    {
+      "id": "kei.ict",
+      "domain": "ICT",
+      "axis": "overall_satisfaction_kei",
+      "title": "ICT·满意度KEI",
+      "scope": "ICT整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "ICT/满意度KEI.json",
+      "xlsx": "ICT/满意度KEI.xlsx",
+      "markdown": "ICT/满意度KEI.md",
+      "source_item_count": 12,
+      "leaf_count": 17,
+      "sha256": {
+        "json": "078ed2bddbfe01db61a1f5284fc60307f85486d633aa620cdd8c58d9131f1c9e",
+        "xlsx": "655afb2524fbeb8f340c046499638af433b99cec2bb05f83f0cc2b6c947cf69c"
+      }
+    },
+    {
+      "id": "kei.cloud",
+      "domain": "华为云",
+      "axis": "overall_satisfaction_kei",
+      "title": "华为云·满意度KEI",
+      "scope": "华为云整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "华为云/满意度KEI.json",
+      "xlsx": "华为云/满意度KEI.xlsx",
+      "markdown": "华为云/满意度KEI.md",
+      "source_item_count": 14,
+      "leaf_count": 22,
+      "sha256": {
+        "json": "20cb1d37b2643bd9aab19d6643fdf9d1730c021cca9c422d475bd28ac0545155",
+        "xlsx": "6d53b728df0be67ee620c1663f0df5b4b5d74d0daee856941dea659776b28d77"
+      }
+    },
+    {
+      "id": "kei.automotive",
+      "domain": "车",
+      "axis": "overall_satisfaction_kei",
+      "title": "车·满意度KEI",
+      "scope": "车整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "车/满意度KEI.json",
+      "xlsx": "车/满意度KEI.xlsx",
+      "markdown": "车/满意度KEI.md",
+      "source_item_count": 14,
+      "leaf_count": 23,
+      "sha256": {
+        "json": "d03bb15206d9ffafdb06342140190053c87daad533ae7b951e800773de6c1491",
+        "xlsx": "ea1ab7f87f99eba1621222286cf6891e5f79152449fb320f885a7d43d1afe548"
+      }
+    },
+    {
+      "id": "kei.industrial",
+      "domain": "工业控制",
+      "axis": "overall_satisfaction_kei",
+      "title": "工业控制·满意度KEI",
+      "scope": "工业控制整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "工业控制/满意度KEI.json",
+      "xlsx": "工业控制/满意度KEI.xlsx",
+      "markdown": "工业控制/满意度KEI.md",
+      "source_item_count": 20,
+      "leaf_count": 30,
+      "sha256": {
+        "json": "f823df3228231ed5f4a7381e7f899055426a376322ba06ee2a0b1cad42d635e2",
+        "xlsx": "694e61a8502fc5a77826e070fd0dfdf0fba1c733af08e819693b3244eb00c9e0"
+      }
+    },
+    {
+      "id": "kei.energy",
+      "domain": "数字能源",
+      "axis": "overall_satisfaction_kei",
+      "title": "数字能源·满意度KEI",
+      "scope": "数字能源整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "数字能源/满意度KEI.json",
+      "xlsx": "数字能源/满意度KEI.xlsx",
+      "markdown": "数字能源/满意度KEI.md",
+      "source_item_count": 16,
+      "leaf_count": 26,
+      "sha256": {
+        "json": "a2d118c6f7183c6f7469b80e29f3a0e459b30d13a9656bee29f5c2ed29ba1262",
+        "xlsx": "e6c003700bc4a39ea6351a5fc85ad3a8bc7c5cb8c61b1324b7dbdaa6b0225e15"
+      }
+    },
+    {
+      "id": "kei.process-it",
+      "domain": "流程IT",
+      "axis": "overall_satisfaction_kei",
+      "title": "流程IT·满意度KEI",
+      "scope": "流程IT整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "流程IT/满意度KEI.json",
+      "xlsx": "流程IT/满意度KEI.xlsx",
+      "markdown": "流程IT/满意度KEI.md",
+      "source_item_count": 12,
+      "leaf_count": 19,
+      "sha256": {
+        "json": "804ba0d85e2b0d4c0a60e41c5db96755011f2b9b02fdfe8316a83eadc644e876",
+        "xlsx": "88c644a4920685096d30b4d801e8312de74ab250fc5789c51cbe0733f4564ff8"
+      }
+    },
+    {
+      "id": "kei.developer",
+      "domain": "开发者",
+      "axis": "overall_satisfaction_kei",
+      "title": "开发者·满意度KEI",
+      "scope": "开发者整体满意度/体验评价维度的候选参考，非已验证量表；其他维度由AI按本轮项目另建。",
+      "json": "开发者/满意度KEI.json",
+      "xlsx": "开发者/满意度KEI.xlsx",
+      "markdown": "开发者/满意度KEI.md",
+      "source_item_count": 18,
+      "leaf_count": 26,
+      "sha256": {
+        "json": "94fb87e3c557ef0258fd7309ceb7869c236922a5e22b649065239ff46919f2e8",
+        "xlsx": "e7f68aa4dbeb65b03a78b3f8063cec711c74d99a80b957a31acfb4aef8b5ab00"
+      }
+    },
+    {
+      "id": "compute.product_module",
+      "domain": "计算一体机",
+      "axis": "product_module",
+      "title": "计算一体机·产品模块",
+      "scope": "计算一体机已有产品模块分类的项目参考；独立于满意度、情绪和其他标签轴，不视为跨领域通用标准。",
+      "json": "计算一体机/产品模块.json",
+      "xlsx": "计算一体机/产品模块.xlsx",
+      "markdown": "计算一体机/产品模块.md",
+      "source_item_count": 8,
+      "leaf_count": 9,
+      "sha256": {
+        "json": "033946d993fb1c58d1d08c2d1c37a5cb49384ecdc8cdeb1ba7bca8ab96b3cdc3",
+        "xlsx": "e34bb8d8ccc3107f222a9519716918713e0deea71d1db1f9197f2405ffc3a1df"
+      }
+    },
+    {
+      "id": "compute.experience_dimension",
+      "domain": "计算一体机",
+      "axis": "experience_dimension",
+      "title": "计算一体机·体验维度",
+      "scope": "计算一体机已有体验维度分类的项目参考；独立于满意度、情绪和其他标签轴，不视为跨领域通用标准。",
+      "json": "计算一体机/体验维度.json",
+      "xlsx": "计算一体机/体验维度.xlsx",
+      "markdown": "计算一体机/体验维度.md",
+      "source_item_count": 5,
+      "leaf_count": 6,
+      "sha256": {
+        "json": "25254f4895a69736f699498a444bd39eccda15a40860ff7986a0ffb185f96822",
+        "xlsx": "ca06605ad657110327ac224423419b60501cc0682eeb1ca30b4759004045b6c0"
+      }
+    },
+    {
+      "id": "compute.user_scene",
+      "domain": "计算一体机",
+      "axis": "user_scene",
+      "title": "计算一体机·用户场景",
+      "scope": "计算一体机已有用户场景分类的项目参考；独立于满意度、情绪和其他标签轴，不视为跨领域通用标准。",
+      "json": "计算一体机/用户场景.json",
+      "xlsx": "计算一体机/用户场景.xlsx",
+      "markdown": "计算一体机/用户场景.md",
+      "source_item_count": 6,
+      "leaf_count": 7,
+      "sha256": {
+        "json": "d4783545d5f2a9c39017da8abf39c1a5fed74bd067260fc882ea96f0ee522d4b",
+        "xlsx": "e4f726dbd3e77c4ed936961e16435788062e65c43daedd47f0ea6fe3698c6a7a"
+      }
+    }
+  ]
+}
