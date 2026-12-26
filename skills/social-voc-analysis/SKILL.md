@@ -51,17 +51,9 @@ description: 独立分析小红书、抖音等社交材料，开展舆情、竞�
 
 1. **检查证据并按需取数。** 读取用户材料与已有采集包，区分召回、详情、评论、媒体转写及缺失状态。已有材料足够时不重复采集；需要在线取数时先完成 MCP 前置检查，再按 [references/handoff.md](references/handoff.md) 直接调用已发现的 guaikei MCP。本 Skill 自包含，不委派给其他采集或分析 Skill。
 2. **构造连续证据片段。** 保留原始文本与上下文，按平台和来源单元去重；摘要、转写、改写稿分别标记。采集字段到分析字段的映射、原文回链和分析快照见 [references/data-contract.md](references/data-contract.md)。已有规范采集包且宿主有 Python 时，可用 `python scripts/prepare_analysis.py <run-dir>` 生成全部为 pending 的初始快照；它不自动纳入材料或生成发现，不覆盖既有快照。原始返回值应先经采集端的平台适配，不能在分析阶段猜测字段含义。
-3. **提取观点与聚类。** 读取 [references/analysis.md](references/analysis.md) 和 [references/coverage.md](references/coverage.md)。默认处理本轮全部选定材料，先从原始输入独立建立分母，再分批读取完整文字，保存逐来源、逐段处理及观点复核结果；不能用 ID 齐全或批次摘要代替阅读和语义分析。逐来源记录资格与具体理由，再提取“对象、方面、判断、条件或理由”的全部相关观点。正负向落到方面；观点类别、证据性质、主题、场景和旅程分别记录。先描述性聚类，再回看原文检查遗漏、正反例和机制。选用词语/词云时读 [references/keyword-method.md](references/keyword-method.md)，选用场景旅程时读 [references/journey-method.md](references/journey-method.md)，不把评价极性当情绪或补造业务指标。需要一源多观点、跨视图联动或全量观点验收时按 [references/opinion-contract.md](references/opinion-contract.md) 建立可回链的独立观点层。
+3. **提取观点与聚类。** 读取 [references/analysis.md](references/analysis.md) 和 [references/coverage.md](references/coverage.md)。默认处理本轮全部选定材料，先从原始输入独立建立分母，再分批读取完整文字，保存逐来源、逐段处理及观点复核结果；不能用 ID 齐全或批次摘要代替阅读和语义分析。逐来源记录资格与具体理由，再提取“对象、方面、判断、条件或理由”的全部相关观点。正负向落到方面；观点类别、证据性质、主题、场景和旅程分别记录。先描述性聚类，再回看原文检查遗漏、正反例和机制。选用词语/词云时读 [references/keyword-method.md](references/keyword-method.md)，选用场景旅程时读 [references/journey-method.md](references/journey-method.md)，需要比较阶段评价并绘制净评价曲线时再读 [references/journey-evaluation.md](references/journey-evaluation.md)。这些均为同一分析阶段的选配方法，默认沿用本轮数据、范围与已确定口径，不另设必经配置卡片；只有会改变分析含义的缺失信息才在对话中补充确认。不把评价极性当情绪或补造业务指标。需要一源多观点、跨视图联动或全量观点验收时按 [references/opinion-contract.md](references/opinion-contract.md) 建立可回链的独立观点层。
 4. **解释材料并形成回答。** 读取 [references/decision-synthesis.md](references/decision-synthesis.md)。舆情研究先区分事件、来源说法与争议，再解释不同评价；竞品研究同维度比较定位、优势、不足及成立条件，按需结合场景、旅程与用户预期。区分来源明说与分析推断，用户需要产品设计时才展开方案。证据关系按具体主张判定，统计从冻结判定计算；不同立场不自动构成反证，共同主题不能代替产品差异，未知不能写成缺功能。
 5. **编写并审阅正式报告。** 读取 [references/output.md](references/output.md) 和 [references/report-language.md](references/report-language.md)；HTML 另读 [references/report-design.md](references/report-design.md)。将分析台账转写为明确判断，以专业书面语回答主问题；按阅读任务选择段落、比较表、行为路径或图表，证据就近可查。根据内容选择连续章节、目录、Tab 或独立视图，各视图共用证据口径；不默认堆满模块或交互。语言修订与实质分析修订分别留痕，不暗改编码、分母、引文和来源日期。
-
-## 可选：用户旅程与阶段净评价
-
-用户需要按任务阶段比较评价、定位障碍或绘制旅程图时，读取 [阶段净评价模块](references/journey-evaluation.md)。先运行 `scripts/start_journey.py`，沿用仓库“选择资料→确认与分析”的本机配置卡片，等待用户提交；仅本模块增加此入口。可读取已有 Excel/CSV 标签，或规范的 opinions.json；缺标签时由当前 AI 逐条语义判断，脚本不按关键词代判。
-
-用 `scripts/journey_evaluation.py` 冻结明细、按确认的单位与权重统计，生成本地 HTML、可回查 Excel、CSV 和 SVG，已有本机浏览器时可选 PNG。净评价是阶段内正负评价的差额比例，不是同一用户的连续情绪；未知单列、空阶段断开。每阶段显示去重有效记录数和声量，小样本注明仅供参考。阶段行为、触点、痛点及优势由真实记录支持，缺证据保留空白。
-
-输出使用原 `report-bindings-v1` 和新增 `journey-evaluation-v1`，不覆盖原 `journey-map-v1`。独立历史表格统计不自动补签原文复核、覆盖或正式研究完成。正式研究接入方式与统一校验见模块文档。
 
 ## 可信边界
 
@@ -84,7 +76,7 @@ description: 独立分析小红书、抖音等社交材料，开展舆情、竞�
 | MCP 输出映射与任务恢复 | [本地 MCP 工具](references/mcp-local-tools.md) |
 | 来源、观点与完整复核 | validate_analysis.py、validate_opinions.py、validate_coverage.py；见 [覆盖规范](references/coverage.md) |
 | 样本分布 | validate_quantitative.py；见 [定量规范](references/quantitative-analysis.md) |
-| 阶段净评价 | journey_evaluation.py validate；配置卡片、口径与文件见 [模块规范](references/journey-evaluation.md) |
+| 阶段净评价 | journey_evaluation.py validate；分析口径与文件见 [模块规范](references/journey-evaluation.md) |
 | 关键词或旅程 | validate_research_modules.py 显式指定 keywords/journey/all；auto 跳过不代表必需模块通过 |
 | 报告数字、发现、原声与修订依赖 | [报告绑定](references/report-bindings.md)、validate_report_bindings.py、artifact_manifest.py |
 | 正式成稿与实际界面 | [输出](references/output.md)、[语言](references/report-language.md)、[视觉](references/report-design.md)；语言扫描仅提示候选问题 |

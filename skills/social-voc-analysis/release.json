@@ -1,6 +1,6 @@
 {
   "skill": "social-voc-analysis",
-  "version": "2026.11.12.3",
+  "version": "2026.11.12.4",
   "external_access": {
     "provider": "guaikei",
     "transport": "mcp"
